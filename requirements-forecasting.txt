@@ -1,0 +1,4 @@
+# Only needed for precompute_forecasts.py (TiRex forecasts)
+-r requirements.txt
+torch==2.9.0
+tirex-ts==1.1.0

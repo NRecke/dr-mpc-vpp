@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Distributionally Robust Model Predictive Control for Virtual Power Plants"
+type: software
+license: MIT
+authors:
+  - family-names: Recke
+    given-names: Nikolas
+  - family-names: Hudoba de Badyn
+    given-names: Mathias
+preferred-citation:
+  type: article
+  title: "Distributionally Robust Model Predictive Control for Virtual Power Plants"
+  authors:
+    - family-names: Recke
+      given-names: Nikolas
+    - family-names: Hudoba de Badyn
+      given-names: Mathias
+  year: 2026
+  doi: "10.48550/arXiv.2605.14642"
+  identifiers:
+    - type: other
+      value: "arXiv:2605.14642"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2605.14642"
+  notes: "Presented at the IFAC World Congress 2026"

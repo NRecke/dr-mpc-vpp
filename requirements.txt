@@ -1,0 +1,17 @@
+# Core dependencies (simulation, tables, figures). Versions as used for the paper runs (Python 3.11).
+# MOSEK requires a licence (free academic licences: https://www.mosek.com/products/academic-licenses/).
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.16.2
+cvxpy==1.7.3
+Mosek==11.0.29
+pvlib==0.13.1
+matplotlib==3.10.7
+tqdm==4.67.1
+# fallback solvers (only used in steps where MOSEK fails, as in the paper runs)
+osqp==1.0.4
+ecos==2.0.14
+# ERA5 files (prepare_weather_data.py; cdsapi only for --download)
+xarray==2026.2.0
+netCDF4==1.7.4
+cdsapi==0.7.7
